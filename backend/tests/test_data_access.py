@@ -85,7 +85,7 @@ async def test_upload_binary_lands_raw(client, monkeypatch, tmp_path):
 
 
 # ---------------------------------------------------------------------------
-# 数据接入重构 #1/#2/#8:semantic_type 正交维度(docs/plan/14)
+# 数据接入重构 #1/#2/#8:semantic_type 正交维度(00-docs/plan/14)
 # ---------------------------------------------------------------------------
 @pytest.mark.asyncio
 async def test_upload_explicit_semantic_type_normalizes_and_snapshots(

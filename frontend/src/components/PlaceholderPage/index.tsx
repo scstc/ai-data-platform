@@ -11,7 +11,7 @@ export interface PlaceholderPageProps {
   requirementIds: number[];
   /** 对应原始需求项中文原文摘要，逐条展示 */
   requirements: string[];
-  /** 知识库文档提示文案（指向 docs/data-engineering/ 对应篇目，纯文案不跳转） */
+  /** 知识库文档提示文案（指向 00-docs/data-engineering/ 对应篇目，纯文案不跳转） */
   docHint?: string;
 }
 

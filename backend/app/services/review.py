@@ -13,7 +13,7 @@ safety 字段(供打标版本写盘),最后聚合成审核报告(report)。
 sampleLimit(默认 500):只扫前 N 行,report.sampleLimitApplied=true(不静默截断);
 未扫行 safety.scanned=false、flagged=false。
 
-设计见 docs/plan/07-内容安全设计.md §3。
+设计见 00-docs/plan/07-内容安全设计.md §3。
 """
 
 from __future__ import annotations

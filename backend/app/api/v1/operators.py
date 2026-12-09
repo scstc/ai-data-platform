@@ -1,6 +1,6 @@
 """算子目录路由:兼容旧 /operators + 全量算子工厂(查询/分面/详情)。
 
-设计见 docs/plan/04-算子市场设计.md。算子目录是无状态参考数据(不入库)。
+设计见 00-docs/plan/04-算子市场设计.md。算子目录是无状态参考数据(不入库)。
 """
 
 from __future__ import annotations

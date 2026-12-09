@@ -5,7 +5,7 @@ Revises: 0030_add_operator_effect_demo
 Create Date: 2026-06-30 00:31:00.000000
 
 数据治理整改方案 阶段1 / G1:为 DatasetVersion 增训练用途元数据。
-训练平台据此按 train_type 过滤可用数据集(见 docs/training-dataset-format-spec.md §4)。
+训练平台据此按 train_type 过滤可用数据集(见 00-docs/training-dataset-format-spec.md §4)。
 两列均 nullable、无 server_default,存量行留空,可安全回退。
 record_count 复用现有 rows 列(语义等价),不新增冗余列,在 API 层映射输出。
 """

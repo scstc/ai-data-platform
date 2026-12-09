@@ -10,7 +10,7 @@ import type { ReactNode } from 'react';
 
 /** 数据集来源/接入方式(类型三轴之一)的统一元数据。
  *  列表「来源」列、详情页统一从这里取标签/颜色/图标,避免各处漂移。
- *  对齐后端 source_kind 受控枚举(见 docs/superpowers/specs/2026-06-22-dataset-type-redesign-design.md)。 */
+ *  对齐后端 source_kind 受控枚举(见 00-docs/superpowers/specs/2026-06-22-dataset-type-redesign-design.md)。 */
 export type SourceKindMeta = {
   label: string;
   /** antd Tag color(预设色名) */

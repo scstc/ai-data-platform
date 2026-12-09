@@ -5,7 +5,7 @@ Revises: 0001_initial
 Create Date: 2026-06-08
 
 M0 地基:Dataset / DatasetVersion / Job / JobInput 四张核心表
-(领域模型见 docs/plan/03-架构设计.md §1)。
+(领域模型见 00-docs/plan/03-架构设计.md §1)。
 """
 
 from __future__ import annotations

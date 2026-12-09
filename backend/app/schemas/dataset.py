@@ -1,4 +1,4 @@
-"""数据集相关 schema(读模型),对照领域模型 docs/plan/03-架构设计.md §1。"""
+"""数据集相关 schema(读模型),对照领域模型 00-docs/plan/03-架构设计.md §1。"""
 
 from __future__ import annotations
 
@@ -51,7 +51,7 @@ class DatasetVersionRead(CamelModel):
     source_datasource_id: str | None = None
     produced_by_job_id: str | None = None
     note: str | None = None
-    # 安全扫描结论 + 发布状态(#4 发布门,docs/plan/11)
+    # 安全扫描结论 + 发布状态(#4 发布门,00-docs/plan/11)
     scan_verdict: str = "unscanned"
     verdict_source: str | None = None
     verdict_note: str | None = None
@@ -206,7 +206,7 @@ class DatasetUpdate(CamelModel):
 
     name: str | None = None
     description: str | None = None
-    # data_type 保持 free-string,不收紧(避免编辑存量数据集 422,见 docs/plan/14)
+    # data_type 保持 free-string,不收紧(避免编辑存量数据集 422,见 00-docs/plan/14)
     data_type: str | None = None
     # semantic_type 写入路径校验为枚举:非法值 422;None 放行(向后兼容)
     semantic_type: SemanticType | None = None

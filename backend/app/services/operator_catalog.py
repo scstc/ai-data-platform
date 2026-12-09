@@ -3,7 +3,7 @@
 原设计:构建期生成 JSON 快照(operators_catalog.json)
 新设计:算子入库,支持运行时统计、动态查询、用户自定义算子
 
-设计见 docs/plan/04-算子市场设计.md。
+设计见 00-docs/plan/04-算子市场设计.md。
 """
 
 from __future__ import annotations
@@ -166,7 +166,7 @@ def catalog_meta() -> dict[str, Any]:
 # 由 data-juicer 全量算子业务归类生成
 # (primary/secondary=蒸馏 且为 filter/dedup/selector、非多模态)。
 # 含 LLM/GPU 评分类 filter——运行时按算力门 gating(UI「只看可运行」隐藏不可用项)。
-# 归类见 docs/ 算子业务归纳;平台侧硬编码,data-juicer 仓无 PR。
+# 归类见 00-docs/ 算子业务归纳;平台侧硬编码,data-juicer 仓无 PR。
 DISTILLATION_OPS: frozenset[str] = frozenset(
     {
         "alphanumeric_filter",
@@ -221,7 +221,7 @@ def is_distillation_operator(name: str) -> bool:
 # 版权/页眉/参考文献/脱敏 等),1→1 去噪规范化。
 # 由 data-juicer 全量算子业务归类生成(primary/secondary=清洗 的 mapper);
 # 另保留 2 个清洗场景常用 filter。
-# 归类见 docs/ 算子业务归纳;平台侧硬编码,data-juicer 仓无 PR。
+# 归类见 00-docs/ 算子业务归纳;平台侧硬编码,data-juicer 仓无 PR。
 CLEANSING_OPS: frozenset[str] = frozenset(
     {
         # 规则 mapper:去噪 / 规范化
@@ -260,7 +260,7 @@ CLEANSING_OPS: frozenset[str] = frozenset(
 # 由 data-juicer 全量算子业务归类生成(make/augment 桶的 mapper)。多数依赖 LLM,
 # 未配 OPENAI_API_KEY 时按 needs_api 拦截。合成(make)=造新数据(1→N);
 # 增强(augment)=改写已有(1→1)。
-# optimize_prompt / pair_preference 双用,同时在两桶。归类见 docs/;
+# optimize_prompt / pair_preference 双用,同时在两桶。归类见 00-docs/;
 # 平台侧硬编码,DJ 仓无 PR。
 MAKE_OPS: frozenset[str] = frozenset(
     {

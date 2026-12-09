@@ -14,7 +14,7 @@ report.removedArchives——连同 review_findings 逐条命中与审计中间�
 
 异常 → ReviewError(上层置 job failed)。并发信号量由 job_runner 统一持有。
 
-设计见 docs/plan/07-内容安全设计.md §3.2。
+设计见 00-docs/plan/07-内容安全设计.md §3.2。
 """
 
 from __future__ import annotations
@@ -130,7 +130,7 @@ def _verdicts(
 ) -> tuple[str, str]:
     """(被审版本 verdict, 产出版本 verdict)。
 
-    被审版本口径三态(#4 发布门,见 docs/plan/11):
+    被审版本口径三态(#4 发布门,见 00-docs/plan/11):
       有命中 → failed;零命中但只扫了样本/只审了部分成员 → unscanned;
       零命中且全量全成员 → passed。"passed" 必须意味着"整版都扫过且干净"。
     产出版本(净化版)已剔除全部命中,产出无命中——但仅当全量全成员扫过才敢判

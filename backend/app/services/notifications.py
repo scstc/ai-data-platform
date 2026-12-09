@@ -1,6 +1,6 @@
 """站内通知服务:终态埋点写入(emit)+ 查询 / 标记已读。
 
-设计要点(见 docs/superpowers/specs/2026-06-28-notification-center-design.md):
+设计要点(见 00-docs/superpowers/specs/2026-06-28-notification-center-design.md):
 - ``emit`` 复用 choke point 当前 session,通知行与任务终态在**同一事务**内提交
   (不自行 commit),避免「任务已落终态但通知丢失」的不一致。
 - ``emit`` 内任何异常只 loud log、**不向上抛**——通知是旁路,绝不能让一个已成功

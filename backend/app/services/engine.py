@@ -1,6 +1,6 @@
 """加工引擎:把算子编排生成 data-juicer YAML → 子进程跑 dj-process → 产出新版本。
 
-设计见 docs/plan/02(集成)与 03(模型)。后端(py3.12)通过子进程调用
+设计见 00-docs/plan/02(集成)与 03(模型)。后端(py3.12)通过子进程调用
 data-juicer venv(py3.11)的 dj-process,进程隔离、规避版本冲突。
 多 job 并发由信号量限流;单 job 内并行由 np 控制。
 """

@@ -22,7 +22,7 @@ frontend/.umi-production
 
 # 本仓库非镜像所需的大件
 dashboard
-docs
+00-docs
 .claude
 .omc
 **/.omc

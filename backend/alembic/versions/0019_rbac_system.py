@@ -4,7 +4,7 @@ Revision ID: 0019_rbac_system
 Revises: 0018_dataset_tags
 Create Date: 2026-06-25
 
-完整动态 RBAC 地基(设计见 docs/superpowers/specs/2026-06-25-rbac-system-management-design.md)。
+完整动态 RBAC 地基(设计见 00-docs/superpowers/specs/2026-06-25-rbac-system-management-design.md)。
 迁移自包含:不 import app 代码。种子 id 用固定值,保证幂等与可被测试/前端对齐。
 
 表名核对:upload 表为 upload_records;datasource/dataset 已有 creator、job 已有

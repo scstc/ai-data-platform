@@ -4,14 +4,14 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 仓库关系（最重要）
 
-工作区根目录同时挂**两个互相独立的 Git 仓库**，git 操作必须分别在各自目录执行：
+工作区由**平台父仓库 + `data-juicer` Git 子模块**组成。源码提交仍在各自仓库执行，父仓库记录子模块的确切提交：
 
 | 仓库 | 路径 | 远端 | 角色 |
 |------|------|------|------|
 | `ai-data-platform` | `.` | `scstc/ai-data-platform` | 平台源码、文档、knowledge-graph 静态 dashboard |
 | `data-juicer` | `data-juicer/` | `scstc/data-juicer` | fork 自 `datajuicer/data-juicer`，构建期编进后端镜像 |
 
-> `data-juicer/` 已被 `.gitignore` 排除（**不是本仓库子模块**）。`frontend/` 与 `backend/` 都是本仓库的普通目录（非独立仓库）。前端契约见 `frontend/src/services/data-platform/api.ts`；后端实现这些接口（`backend/app/api/v1/`），启动 `MOCK=none npm run dev` 即对接真实后端（代理见 `frontend/config/proxy.ts`）。
+> 新工作区用 `git clone --recurse-submodules`；已有工作区执行 `/adp-init` 按父仓库记录初始化或更新子模块。`frontend/` 与 `backend/` 都是本仓库的普通目录（非独立仓库）。前端契约见 `frontend/src/services/data-platform/api.ts`；后端实现这些接口（`backend/app/api/v1/`），启动 `MOCK=none npm run dev` 即对接真实后端（代理见 `frontend/config/proxy.ts`）。
 
 两仓库均使用 `main / dev / prod` 三分支，日常开发走 `dev`：
 
@@ -25,7 +25,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `frontend/CLAUDE.md` + `frontend/AGENTS.md` — 前端细则（Umi Max v4 / antd v6 / ProComponents v3 / Biome / utoopack / Conventional Commits / Node ≥ 22）
 - `.claude/commands/*.md` — `/adp-*` / `/dj-*` skill 的执行步骤（直接读对应文件即可照跑）
 - `.claude/settings.json` — 注册了 `understand-anything` plugin
-- `docs/README.md` — 业务/规划/研究文档索引
+- `00-docs/README.md` — 业务/规划/研究文档索引
 
 ## 优先用知识图谱了解代码
 
@@ -65,7 +65,7 @@ data-juicer 子仓库代码结构量大，**先查 `data-juicer/.understand-anyt
 
 | 命令 | 用途 |
 |------|------|
-| `/adp-init` | 首次 clone data-juicer（`dev` 分支）到 `data-juicer/` |
+| `/adp-init` | 初始化或同步 `data-juicer` 到父仓库锁定的提交 |
 | `/adp-dashboard` | 同步图谱数据到 `dashboard/` 并后台起静态站 `:8765` |
 | `/adp-start` | **一键本地起平台**（后端 :18003 + 前端 :8001 真实后端） |
 | `/adp-deploy` | **部署到 10.60.1.60**（`git archive` 同步 + `docker compose` 重建） |
@@ -103,7 +103,7 @@ data-juicer 子仓库代码结构量大，**先查 `data-juicer/.understand-anyt
 - **Docker Hub 封禁**：基础镜像需提前缓存到本地（`docker pull --platform linux/amd64` → `save` → `scp` → `load`），不拉新基础镜像
 - 数据卷保留：`adp_pg_data`（PG）、`adp_data`（`/data/uploads` + `/data/datasets`）
 - DB 迁移：`backend-entrypoint.sh` 自动 `alembic upgrade head`，**部署前确认新迁移可回退**
-- `data-juicer/` 不随平台 git archive 走 → 若 DJ 也升级，需单独 rsync
+- `git archive` 不递归导出子模块 → 部署时同时归档父仓库锁定的 `data-juicer` 提交，不能沿用未核对的服务器旧目录。
 
 ### 编排 + 镜像结构（`deploy/docker-compose.yml` + `deploy/backend.Dockerfile`）
 
@@ -210,7 +210,7 @@ cd backend && uv run pytest tests/test_files.py tests/test_datasets_preview.py \
 
 ## 文档约定
 
-新增文档放 `docs/` 并在 `docs/README.md` 索引表登记。敏感凭据文件（SSH/DB 密码等）已被 `.gitignore` 排除 `docs/数据库安装信息汇总*.md`。
+新增文档放 `00-docs/` 并在 `00-docs/README.md` 索引表登记。敏感凭据文件（SSH/DB 密码等）已被 `.gitignore` 排除 `docs/数据库安装信息汇总*.md`。
 
 ## 容器内调试常见路径
 

@@ -4,7 +4,7 @@ Revision ID: 0009_categories
 Revises: 0008_hosted_s3
 Create Date: 2026-06-15
 
-分类管理(#15,设计见 docs/plan/09-分类管理设计.md):
+分类管理(#15,设计见 00-docs/plan/09-分类管理设计.md):
 - 建 categories 表(扁平、name 唯一)。
 - datasets / datasources / ingest_tasks 各加 category_id(String,nullable,无 FK)。
 - 数据集分类收口:从 datasets.business_category 的非空 distinct 值播种 categories

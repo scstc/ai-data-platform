@@ -31,7 +31,7 @@ const pickErrMsg = (err: unknown, fallback: string): string => {
  *
  * 数据湖是多源汇聚的容器:一个湖可承接数据库/对象存储/HDFS/本地/API 多种来源
  * 的快照,类型和来源属于每一次接入(快照层),不属于湖本身。
- * 见 docs/数据治理.md、docs/data-lake-implementation.md。
+ * 见 00-docs/数据治理.md、00-docs/data-lake-implementation.md。
  */
 const DataLakesPage: FC = () => {
   const access = useAccess();

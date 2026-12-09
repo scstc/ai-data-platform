@@ -544,7 +544,7 @@ async def extract_to_new_dataset(
     try:
         # 二进制快照(图片/音频/视频)按模态分组,各自落一个 manifest 版本(DJ 可读
         # 契约,见 landing.land_media_manifest);前置解析(OCR/ASR/关键帧,见
-        # docs/数据治理.md §2.2)尚未实现,manifest 里的 text 先是占位 token。
+        # 00-docs/数据治理.md §2.2)尚未实现,manifest 里的 text 先是占位 token。
         binary_snapshots = [
             s for s in snapshots if s.storage_format in BINARY_FORMATS
         ]

@@ -1,11 +1,9 @@
 #!/usr/bin/env bash
-# Codespace 初始化:复刻本地布局(data-juicer 嵌套克隆)+ 安装 Claude Code
+# Codespace 初始化:data-juicer 子模块 + 安装 Claude Code
 set -euo pipefail
 
-# 1. 克隆 data-juicer 到主仓库内(已被 .gitignore 排除,与本地布局一致)
-if [ ! -d data-juicer ]; then
-  git clone --branch dev https://github.com/scstc/data-juicer.git
-fi
+# 1. 检出主仓库锁定的 data-juicer 版本
+git submodule update --init --recursive --checkout -- data-juicer
 
 # 2. 安装 uv(data-juicer 依赖管理用,项目依赖按需手动 uv sync)
 pip install uv

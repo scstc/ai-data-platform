@@ -38,14 +38,14 @@ class Dataset(Base):
     name: Mapped[str] = mapped_column(String, nullable=False)
     description: Mapped[str | None] = mapped_column(String, nullable=True)
     # 接入/格式功能键(#2):text | multimodal | cot | qa | sql | image | csv-tsv 等。
-    # 被数据接入页分栏过滤 + 媒体字段解析复用,保持 free-string,勿收紧(见 docs/plan/14)。
+    # 被数据接入页分栏过滤 + 媒体字段解析复用,保持 free-string,勿收紧(见 00-docs/plan/14)。
     data_type: Mapped[str | None] = mapped_column(String, nullable=True)
     # 语义类型(#1/#2/#8,与 data_type 正交):10 类 LLM 语义之一(SemanticType 枚举,
-    # 校验在 Pydantic 层),供统一语义展示/筛选。存量行为空(见 docs/plan/14 §3)。
+    # 校验在 Pydantic 层),供统一语义展示/筛选。存量行为空(见 00-docs/plan/14 §3)。
     semantic_type: Mapped[str | None] = mapped_column(String, nullable=True)
     # 来源/接入方式(三轴拆分,取代 data_type 的来源语义):受控枚举
     # database | object_store | hdfs | local_upload | api_push;接入时确定。
-    # 托管(origin=hosted)本期留空。设计见 docs/superpowers/specs §类型三轴拆分。
+    # 托管(origin=hosted)本期留空。设计见 00-docs/superpowers/specs §类型三轴拆分。
     source_kind: Mapped[str | None] = mapped_column(String, nullable=True)
     # 原始格式(三轴拆分):接入时捕获的用户视角格式(txt/docx/csv/jsonl/image…),
     # 与 DatasetVersion.format(归一后存储格式,恒 jsonl)区分;数据库直连留空。

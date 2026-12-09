@@ -4,7 +4,7 @@ Revision ID: 0039_ingest_task_lake_id
 Revises: 0038_data_lake_multisource
 Create Date: 2026-07-01
 
-按数据治理规范(docs/数据治理.md §5),采集任务的目标从"数据集"改为"数据湖":
+按数据治理规范(00-docs/数据治理.md §5),采集任务的目标从"数据集"改为"数据湖":
 - 存量任务:dataset_id 保留(未迁移前继续落数据集,零回归)
 - 新任务:lake_id 优先,落湖快照,数据集通过'从湖抽取'作业单独产生
 

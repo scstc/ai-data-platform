@@ -43,7 +43,7 @@ class DatasetVersion(Base):
     rows: Mapped[int | None] = mapped_column(BigInteger, nullable=True)
     size: Mapped[int | None] = mapped_column(BigInteger, nullable=True)
     # 语义类型快照(#1/#2/#8):该版本数据的 LLM 语义类型(SemanticType 之一);
-    # 跨类型加工/融合产物可追溯(融合记 fusion)。与 data_type 正交,见 docs/plan/14。
+    # 跨类型加工/融合产物可追溯(融合记 fusion)。与 data_type 正交,见 00-docs/plan/14。
     semantic_type: Mapped[str | None] = mapped_column(String, nullable=True)
     # 多模态模态快照:该版本出现过的模态集合(images/audios/videos/text 子集);
     # 仅 semantic_type=multimodal 版本写入(落地时算)。供列表"图片/视频/音频/跨模态"
@@ -62,7 +62,7 @@ class DatasetVersion(Base):
     produced_by_job_id: Mapped[str | None] = mapped_column(String, nullable=True)
     # 版本说明 / changelog
     note: Mapped[str | None] = mapped_column(String, nullable=True)
-    # 安全扫描结论(#4 发布门,见 docs/plan/11):unscanned | passed | failed。
+    # 安全扫描结论(#4 发布门,见 00-docs/plan/11):unscanned | passed | failed。
     # 内容审核任务完成后自动回写;auto 结论可被有权限者人工覆盖。
     scan_verdict: Mapped[str] = mapped_column(
         String, nullable=False, server_default="unscanned"
@@ -96,8 +96,8 @@ class DatasetVersion(Base):
     quality_verdict: Mapped[str] = mapped_column(
         String, nullable=False, server_default="skipped"
     )
-    # 训练用途(治理整改 G1,见 docs/data-governance-remediation-plan.md 阶段1 /
-    # docs/training-dataset-format-spec.md §4):
+    # 训练用途(治理整改 G1,见 00-docs/data-governance-remediation-plan.md 阶段1 /
+    # 00-docs/training-dataset-format-spec.md §4):
     # pretrain/sft/distill/dpo/rlhf/eval/custom。训练平台据此过滤可用数据集;
     # 校验在 Pydantic 层,DB 留 free-string。存量行为空。
     # record_count 复用 rows 列(语义等价),不另设冗余列。

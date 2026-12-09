@@ -1,6 +1,6 @@
 """审计日志路由:GET /audit(仅 admin),分页 + 过滤,按时间倒序。
 
-契约见 docs/plan/06 §2.4:username(ilike)/action(ilike)/method/时间区间过滤,
+契约见 00-docs/plan/06 §2.4:username(ilike)/action(ilike)/method/时间区间过滤,
 返回 PageResponse[AuditLogRead]。门控 require_admin(越权防护在后端)。
 """
 

@@ -4,7 +4,7 @@ Revision ID: 0038_data_lake_multisource
 Revises: 0037_seed_data_lake_menu
 Create Date: 2026-07-01
 
-治理文档语义调整("多源统一数据湖",见 docs/数据治理.md §2.1):
+治理文档语义调整("多源统一数据湖",见 00-docs/数据治理.md §2.1):
 - 一个数据湖可以汇聚数据库 + 对象存储 + HDFS + 本地上传等多种来源的快照
 - 类型和来源属于每一次接入(快照),不属于湖本身
 

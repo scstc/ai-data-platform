@@ -1,6 +1,6 @@
 """操作审计中间件:对 /api/v1 的写请求,响应后落一条 audit_logs。
 
-设计要点(docs/plan/06 §2.4):
+设计要点(00-docs/plan/06 §2.4):
 - 只对 method ∈ {POST,PUT,PATCH,DELETE} 且 path 以 /api/v1 开头的请求记录;
   读请求 / OPTIONS 预检不记(天然按 method 过滤,不影响 CORS)。
 - 绝不消费 request body(只读 cookie/method/path/url + response.status_code),

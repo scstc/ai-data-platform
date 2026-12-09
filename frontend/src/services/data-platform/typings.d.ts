@@ -54,7 +54,7 @@ declare namespace DataPlatform {
   /** 数据源类型 */
   type DataSourceType = 's3' | 'hdfs' | 'database' | 'api';
 
-  /** 语义类型（与 dataType 功能键正交，承载 10 类 LLM 数据语义，见 docs/plan/14） */
+  /** 语义类型（与 dataType 功能键正交，承载 10 类 LLM 数据语义，见 00-docs/plan/14） */
   type SemanticType =
     | 'text'
     | 'structured'
@@ -1656,7 +1656,7 @@ declare namespace DataPlatform {
   /** 数据湖读模型(多源汇聚容器,不绑定类型)
    *
    * 类型和来源属于每一次接入(快照层),不属于湖本身:同一个湖可以有 MySQL 快照
-   * + OSS 快照 + PDF 快照并存。见 docs/数据治理.md §2.1。
+   * + OSS 快照 + PDF 快照并存。见 00-docs/数据治理.md §2.1。
    */
   interface DataLake {
     id: string;

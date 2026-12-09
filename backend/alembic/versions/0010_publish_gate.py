@@ -4,7 +4,7 @@ Revision ID: 0010_publish_gate
 Revises: 0009_categories
 Create Date: 2026-06-16
 
-数据安全扫描 = 版本级发布门(#4 通过性指标,设计见 docs/plan/11):
+数据安全扫描 = 版本级发布门(#4 通过性指标,设计见 00-docs/plan/11):
 - 给 dataset_versions 加 5 列:scan_verdict / verdict_source / verdict_note /
   publish_status / published_at。
 - 两个非空状态列带 server_default('unscanned' / 'draft'),存量版本安全回填,

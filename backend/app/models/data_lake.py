@@ -26,7 +26,7 @@ class DataLake(Base):
     - 快照层记录每次接入的具体来源（datasource_id/upload_channel/data_category），
       湖本身不绑定类型——同一个湖里可以有 MySQL 快照 + OSS 快照 + PDF 快照并存
 
-    治理文档语义："多源统一数据湖"，见 docs/数据治理.md §2.1。
+    治理文档语义："多源统一数据湖"，见 00-docs/数据治理.md §2.1。
     """
 
     __tablename__ = "data_lakes"

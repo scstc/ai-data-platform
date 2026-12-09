@@ -1,6 +1,6 @@
 """文件管理路由:管理平台 MinIO 对象存储(收编 BCC 文件管理)。
 
-设计见 docs/plan/10-文件管理设计.md。
+设计见 00-docs/plan/10-文件管理设计.md。
 - 读(列桶/列目录/下载链接/预览):所有登录用户(require_user)。
 - 写(上传/新建文件夹/删除/删目录):仅 admin(require_admin)。
 - 未配置 STORAGE_MINIO_* → 统一 503,不报 500。

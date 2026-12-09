@@ -1173,7 +1173,7 @@ async def land_records(
     产出者(上传为空;采集传任务 id),即血缘上游。非 JSON 原生类型(datetime/
     Decimal 等)经 `default=str` 兜底为字符串。
 
-    语义类型(与 data_type 正交,见 docs/plan/14):
+    语义类型(与 data_type 正交,见 00-docs/plan/14):
     - 显式传 `semantic_type` → 按其标准 schema 归一别名 + 校验(strict 模式
       不合规抛 SemanticValidationError);记录会被归一后落地。
     - 未传 → 按 data_type 默认映射只打**版本/数据集级标签**,**不改记录**(零回归)。
@@ -1700,7 +1700,7 @@ async def land_upload_raw(
 
     `dataset_id` 传入(数据集优先流程)→ 原字节作为 raw 表成员落进该数据集的
     draft 版本(table_name 由文件名派生);不传 → 旧行为(新建 Dataset+v1)。
-    二进制无 dict 行 → 不经 apply_semantic_spec(见 docs/plan/14 §3.6);仅按
+    二进制无 dict 行 → 不经 apply_semantic_spec(见 00-docs/plan/14 §3.6);仅按
     显式 semantic_type 或 data_type 默认映射打**版本/数据集级标签**(结构就绪)。
     """
     if dataset_id is not None:

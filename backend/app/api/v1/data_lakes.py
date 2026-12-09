@@ -709,7 +709,7 @@ async def extract_to_dataset(
     db: SessionDep,
     user: Annotated[User, Depends(require_user)],
 ) -> dict[str, Any]:
-    """从湖快照抽取生成数据集(治理改造契约地基,见 docs/数据治理.md §5)。
+    """从湖快照抽取生成数据集(治理改造契约地基,见 00-docs/数据治理.md §5)。
 
     数据湖 → 数据集的标准链路:
     - 目标数据集二选一:``dataset_name``(新建)或 ``dataset_id``(追加到已有,

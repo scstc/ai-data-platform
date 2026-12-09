@@ -5,7 +5,7 @@ Revises: 0011_job_spec
 Create Date: 2026-06-17
 
 新增正交语义维度 semantic_type(10 类 LLM 语义,与 data_type 功能键正交),
-分别落在数据集级(datasets)与版本级快照(dataset_versions)。设计见 docs/plan/14。
+分别落在数据集级(datasets)与版本级快照(dataset_versions)。设计见 00-docs/plan/14。
 
 仅 add column,全部 nullable,无回填、无 CHECK、无 FK,存量行为空,旧查询零影响。
 枚举在 Pydantic 层强制,DB 列保持 free-string(与 scan_verdict/origin 一致)。

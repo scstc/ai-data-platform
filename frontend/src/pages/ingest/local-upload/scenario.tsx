@@ -14,7 +14,7 @@ import { buildBreadcrumb } from '@/utils/breadcrumb';
 
 const { Text } = Typography;
 
-/** 场景数据类型,对齐后端 semantic_type 设计(docs/plan/14):
+/** 场景数据类型,对齐后端 semantic_type 设计(00-docs/plan/14):
  *  cot / qa / preference / timeseries / gis / multimodal。
  *  「多模态」跳转到「文件源与预处理」设计页;其余类型接入逻辑待定,先占位。 */
 const SCENARIO_TYPES: {

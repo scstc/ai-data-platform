@@ -5,7 +5,7 @@ Revises: 0015_ingest_task_dataset
 Create Date: 2026-06-22
 
 把混在 data_type 里的「来源/接入方式」与「原始格式」拆成两个独立列(数据类型轴
-复用已有 semantic_type)。设计见 docs/superpowers/specs/ 下同日期 redesign 设计稿。
+复用已有 semantic_type)。设计见 00-docs/superpowers/specs/ 下同日期 redesign 设计稿。
 
 新增两列均 nullable、无 CHECK/FK,旧查询零影响。data_type 列保留(向后兼容)。
 

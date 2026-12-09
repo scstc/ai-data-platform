@@ -4,7 +4,7 @@ Revision ID: 0044_lake_objects
 Revises: 0043_review_finding_field
 Create Date: 2026-07-04
 
-背景见 docs/数据湖文件版本模型整改.md。原有 DataLake -> DataLakeSnapshot 两层
+背景见 00-docs/数据湖文件版本模型整改.md。原有 DataLake -> DataLakeSnapshot 两层
 模型里，快照只是"一次接入动作"，区分不了"同一张表/文件的第 N 个版本"。本迁
 移引入 DataLakeObject 承载"文件的稳定身份"，快照下挂到具体文件下按
 version_no 排列。

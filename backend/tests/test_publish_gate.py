@@ -1,4 +1,4 @@
-"""版本级发布门测试(#4,设计见 docs/plan/11)。
+"""版本级发布门测试(#4,设计见 00-docs/plan/11)。
 
 覆盖发布门的端点行为与不变量:
 - 发布门:scan_verdict 必须 passed 才能 publish,否则 409(unscanned/failed)。

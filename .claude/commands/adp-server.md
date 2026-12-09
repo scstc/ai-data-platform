@@ -4,7 +4,7 @@ description: 启动 ai-data-platform 后端（FastAPI + PostgreSQL，端口 1800
 
 # /adp-server — 启动数据平台后端
 
-`backend/` 是 FastAPI + SQLAlchemy async + PostgreSQL 项目，实现前端 `data-platform` 服务层的全部契约（数据源/采集任务/上传 + AI 三接口）。设计文档：`docs/specs/2026-06-04-backend-design.md`。
+`backend/` 是 FastAPI + SQLAlchemy async + PostgreSQL 项目，实现前端 `data-platform` 服务层的全部契约（数据源/采集任务/上传 + AI 三接口）。设计文档：`00-docs/specs/2026-06-04-backend-design.md`。
 
 ## 执行步骤
 

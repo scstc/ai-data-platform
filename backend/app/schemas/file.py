@@ -1,4 +1,4 @@
-"""文件管理请求体 schema(收编 BCC 文件管理,见 docs/plan/10-文件管理设计.md)。
+"""文件管理请求体 schema(收编 BCC 文件管理,见 00-docs/plan/10-文件管理设计.md)。
 
 读端点的响应均为 JSONResponse 裸 dict(不套读模型);此处只定义写端点的请求体。
 """

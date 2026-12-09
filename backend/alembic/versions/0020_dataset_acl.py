@@ -4,7 +4,7 @@ Revision ID: 0020_dataset_acl
 Revises: 0019_rbac_system
 Create Date: 2026-06-25
 
-设计见 docs/superpowers/plans/2026-06-25-dataset-acl.md。迁移自包含。
+设计见 00-docs/superpowers/plans/2026-06-25-dataset-acl.md。迁移自包含。
 存量回填:给每条现存数据集授「普通用户」角色(role-000002)view 级,保现有可见性;
 新建数据集不回填(默认私有,仅 owner+超管可见)。
 """

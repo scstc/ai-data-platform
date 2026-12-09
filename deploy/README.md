@@ -26,7 +26,7 @@
 
 ## 一键部署
 
-需要目标机:Docker + compose,且仓库根目录下存在 `data-juicer/` 子仓库。
+需要目标机:Docker + compose,且仓库根目录下有已初始化的 `data-juicer` 子模块。若从 Git 工作区构建,执行 `git submodule update --init --recursive --checkout -- data-juicer`;若从 `git archive` 部署,还须单独打包父仓库锁定的子模块提交(见 `.claude/commands/adp-deploy.md`)。
 
 ```bash
 # 仓库根目录
@@ -55,7 +55,7 @@ docker compose -f deploy/docker-compose.yml --env-file deploy/.env up -d --build
 | `ENGINE_CONCURRENCY` | 3 | 多 job 并发上限 |
 | `CORS_ORIGINS` | `["http://10.60.1.60"]` | 跨域来源(同源部署可不改) |
 | `AUTH_SECRET` | dev 默认 | 会话令牌签名密钥(#5);生产务必设强随机值,如 `openssl rand -hex 32` |
-| `STORAGE_MINIO_ENDPOINT/ACCESS_KEY/SECRET_KEY` | 空 | 文件管理(平台 MinIO,见 `docs/plan/10-文件管理设计.md`)指向的 MinIO;留空则文件管理接口返回 503。本机默认指向同机 MinIO 栈(见下) |
+| `STORAGE_MINIO_ENDPOINT/ACCESS_KEY/SECRET_KEY` | 空 | 文件管理(平台 MinIO,见 `00-docs/plan/10-文件管理设计.md`)指向的 MinIO;留空则文件管理接口返回 503。本机默认指向同机 MinIO 栈(见下) |
 | `OPENAI_*` | 空 | 可选 LLM;留空则 AI 接口走启发式 |
 
 ## 常用运维
@@ -78,7 +78,7 @@ $C down -v            # 停止并清空数据(危险)
 
 ## 对象存储:MinIO(S3 兼容,独立栈)
 
-10.60.1.60 上另跑一套 **MinIO**(S3 兼容对象存储),**独立于** adp 应用栈,用作三方 S3 数据源 / 外部托管(#18,见 `docs/plan/08-外部S3托管设计.md`)的真实端点与测试源。
+10.60.1.60 上另跑一套 **MinIO**(S3 兼容对象存储),**独立于** adp 应用栈,用作三方 S3 数据源 / 外部托管(#18,见 `00-docs/plan/08-外部S3托管设计.md`)的真实端点与测试源。
 
 | 项 | 值 |
 |------|------|

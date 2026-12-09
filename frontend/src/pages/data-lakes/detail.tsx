@@ -63,7 +63,7 @@ const formatSize = (bytes: number | null): string => {
  *
  * 文件 DataLakeObject = 一张表 / 一个对象的稳定身份,按 identity_key 判重;
  * 同一文件多次采集追加新版本,而非各自散落的快照。血缘链路:
- * 数据集 → 版本快照 → 文件 → 数据湖 → 数据源。见 docs/数据湖文件版本模型整改.md。
+ * 数据集 → 版本快照 → 文件 → 数据湖 → 数据源。见 00-docs/数据湖文件版本模型整改.md。
  */
 const DataLakeDetailPage: FC = () => {
   const { id } = useParams<{ id: string }>();

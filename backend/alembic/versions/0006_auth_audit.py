@@ -4,7 +4,7 @@ Revision ID: 0006_auth_audit
 Revises: 0005_ingest_jobs
 Create Date: 2026-06-15
 
-访问安全(#5)落地(设计见 docs/plan/06-访问安全设计.md):
+访问安全(#5)落地(设计见 00-docs/plan/06-访问安全设计.md):
 - users:登录主体(username 唯一/索引、password_hash、role、disabled)。
 - audit_logs:写操作审计(created_at 索引,供倒序分页)。
 - 种子两个账号(admin/user,口令均 ant.design),保证升级后 admin/ant.design 仍可登。

@@ -4,7 +4,7 @@ Revision ID: 0045_dvt_source_snapshot
 Revises: 0044_lake_objects
 Create Date: 2026-07-04
 
-背景见 docs/数据湖文件版本模型整改.md。湖抽取生成数据集原本只有记录级
+背景见 00-docs/数据湖文件版本模型整改.md。湖抽取生成数据集原本只有记录级
 meta（数据文件内）与自由文本 note 两条弱血缘，DB 模型层查不到"这个成员
 来自哪个湖快照"。本迁移在成员行（一个成员 = 一次快照抽取）加
 source_snapshot_id 弱引用（无 FK），经 snapshot.object_id/version_no 即可

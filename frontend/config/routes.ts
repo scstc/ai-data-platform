@@ -157,7 +157,7 @@ export default [
       { path: '/ingest/files', name: 'files', component: './files' },
     ],
   },
-  // ①.5 数据湖(ODS 原始数据层 · 湖集分离架构 · 见 docs/数据治理.md)
+  // ①.5 数据湖(ODS 原始数据层 · 湖集分离架构 · 见 00-docs/数据治理.md)
   // 数据湖是所有外部数据源的统一入口,原样归档、版本固化、血缘追踪
   {
     path: '/data-lakes',

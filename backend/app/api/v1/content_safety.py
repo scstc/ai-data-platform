@@ -10,7 +10,7 @@
 - /content-safety/rules:自定义规则库 CRUD(敏感词/正则,带类别与严重度);
   建任务按 ruleIds 冻结进 spec,上传前置预检自动合并全部启用项。
 
-设计见 docs/plan/07-内容安全设计.md §3.3。
+设计见 00-docs/plan/07-内容安全设计.md §3.3。
 """
 
 from __future__ import annotations

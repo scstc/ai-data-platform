@@ -4,7 +4,7 @@ Revision ID: 0007_content_safety
 Revises: 0006_auth_audit
 Create Date: 2026-06-15
 
-内容安全审核(#4)落地(设计见 docs/plan/07-内容安全设计.md):
+内容安全审核(#4)落地(设计见 00-docs/plan/07-内容安全设计.md):
 - 新表 review_findings:逐条命中记录(job_id / created_at 加索引,供分页与倒序)。
 - jobs 加 review_report 列(JSONB nullable),存审核汇总报告。
 - 仅加表/加列,不动现网数据(见设计 §5)。

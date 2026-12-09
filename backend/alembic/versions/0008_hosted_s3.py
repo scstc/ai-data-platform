@@ -4,7 +4,7 @@ Revision ID: 0008_hosted_s3
 Revises: 0007_content_safety
 Create Date: 2026-06-15
 
-外部 S3 数据托管(#18)落地(设计见 docs/plan/08-外部S3托管设计.md):
+外部 S3 数据托管(#18)落地(设计见 00-docs/plan/08-外部S3托管设计.md):
 - dataset_versions 加列 source_datasource_id(String,nullable)——hosted 版本
   据此找回 S3 凭证;受管版本为空。
 - 无其它结构变更(origin/storage_uri/format 复用)。仅加一可空列,不动现网数据(见设计 §5)。

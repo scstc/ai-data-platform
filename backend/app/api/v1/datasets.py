@@ -326,7 +326,7 @@ async def upload_as_dataset(
 
     必选 `datasetId`(缺失 422);需对该数据集有写权(否则 403)。
     可选 `semanticType`(与 dataType 正交):传则按其标准 schema 归一+校验;
-    `?strict=true` 时不合规整单 422,否则只计数不阻断(见 docs/plan/14)。
+    `?strict=true` 时不合规整单 422,否则只计数不阻断(见 00-docs/plan/14)。
     """
     # 显式语义类型先校验合法性(非法值 422),再交给落地层
     try:
@@ -2993,7 +2993,7 @@ async def unhost_dataset(dataset_id: str, session: SessionDep) -> JSONResponse:
     return JSONResponse(content={"success": True})
 
 
-# ===== 版本级发布门(#4,设计见 docs/plan/11-数据安全扫描发布门设计.md)=====
+# ===== 版本级发布门(#4,设计见 00-docs/plan/11-数据安全扫描发布门设计.md)=====
 # 只卡发布:质量/加工/标注在草稿版本上不受限;draft→published 需 scan_verdict=passed。
 # 三个写端点均 require_admin,经 #5 审计中间件留痕(资源段 dataset-versions)。
 

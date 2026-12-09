@@ -1,7 +1,7 @@
 """数据类型语义层(L3):`semantic_type` 枚举 + 每类型标准 schema 校验/字段映射。
 
 与 `data_type`(接入/格式功能键,见 datasets 分栏过滤 + 媒体字段解析)**正交**:
-`data_type` 不动,`semantic_type` 承载 11 类 LLM 语义维度。设计见 docs/plan/14。
+`data_type` 不动,`semantic_type` 承载 11 类 LLM 语义维度。设计见 00-docs/plan/14。
 
 本模块**纯函数、无 DB/IO 依赖**,可纯单测;在 `normalize_to_records` 之后调用,
 与文件格式无关(输入已是 list[dict])。
@@ -216,7 +216,7 @@ def infer_semantic_from_data_type(data_type: str | None) -> SemanticType | None:
 
 
 class TrainType(StrEnum):
-    """训练用途(治理整改 G1,见 docs/training-dataset-format-spec.md §4)。
+    """训练用途(治理整改 G1,见 00-docs/training-dataset-format-spec.md §4)。
 
     训练平台据此过滤可用数据集;与 SemanticType(语义维度)正交。
     """

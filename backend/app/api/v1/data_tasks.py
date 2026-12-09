@@ -1,6 +1,6 @@
 """数据任务统一控制台:跨类型(数据治理 + 数据评估)聚合的任务列表。
 
-定位为运维控制台(见 docs/superpowers/specs/2026-06-23-data-task-manager-design.md):
+定位为运维控制台(见 00-docs/superpowers/specs/2026-06-23-data-task-manager-design.md):
 只提供「跨类型统一列表 + 检索」,任务的暂停/继续/停止/重跑/删除等写操作走通用
 ``/jobs/{id}/*`` 端点(已支持 pending/running/paused/cancelled 全状态)。新建任务
 仍回各类型 editor,本端点不负责创建。

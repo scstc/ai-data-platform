@@ -9,7 +9,17 @@
 | `ai-data-platform` | `scstc/ai-data-platform` | 主项目仓库(本仓库) |
 | `data-juicer` | `scstc/data-juicer` | 派生(fork)自阿里的 [`datajuicer/data-juicer`](https://github.com/datajuicer/data-juicer) |
 
-`data-juicer` 被克隆在本仓库的 `data-juicer/` 目录下,但已通过 `.gitignore` 排除,**不纳入 `ai-data-platform` 的版本管理**——它是一个独立维护的 Git 仓库。
+`data-juicer/` 是 Git 子模块。它仍独立维护,平台仓库只记录构建使用的**确切提交**,不会自动跟随 `dev`。
+
+```bash
+# 新工作区:克隆已包含本次迁移的分支
+git clone --recurse-submodules --branch 2026.3.2 https://github.com/scstc/ai-data-platform.git
+
+# 已有工作区:拉取包含迁移的父仓库提交后,在仓库根目录执行
+git submodule update --init --recursive --checkout -- data-juicer
+```
+
+旧工作区已有单独克隆的 `data-juicer/` 时,先检查 `git -C data-juicer status`。有未提交的改动或要保留的本地提交时,先保存改动并记录开发分支;不要删除目录或强制更新。需要更新依赖时,先将目标提交推送到 `data-juicer` 远端,再检出该提交并在父仓库 `git add data-juicer`,随父仓库提交更新引用。
 
 ## 分支策略
 

@@ -2591,7 +2591,7 @@ export async function getExportReport(
 
 // ============================================================================
 // 数据湖(ODS 原始数据层)—— 湖集分离架构:所有外部数据源的统一入口
-// 见 docs/数据治理.md / docs/data-lake-implementation.md
+// 见 00-docs/数据治理.md / 00-docs/data-lake-implementation.md
 // ============================================================================
 
 /** 数据湖列表(分页 + 名称模糊)GET /api/v1/data-lakes */

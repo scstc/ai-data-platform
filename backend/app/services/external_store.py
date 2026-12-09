@@ -6,7 +6,7 @@
 (endpoint,bucket,key,etag) 缓存到本地磁盘,命中即免重复下载,etag 变即自动作废重拉;
 缓存只是可丢弃的性能副本,绝不回写源——source of truth 始终在三方 S3。
 
-设计见 docs/plan/08-外部S3托管设计.md。
+设计见 00-docs/plan/08-外部S3托管设计.md。
 
 ⚠️ 部署红线:本模块(及全代码库)**绝不调用任何 S3 删除**(remove_object /
 remove_bucket)——托管不破坏源数据,"取消托管"只删平台引用。
@@ -746,7 +746,7 @@ async def ensure_lake_bucket() -> None:
     """启动时确保数据湖专用桶存在(best-effort,由调用方吞异常)。
 
     数据湖使用独立桶 `storage_minio_lake_bucket`(默认 adp-data-lake),与
-    upload 桶物理隔离。见 docs/数据治理.md §2.1、data-lake.py 模块注释。
+    upload 桶物理隔离。见 00-docs/数据治理.md §2.1、data-lake.py 模块注释。
     未配置 MinIO → 直接跳过;已配置且桶不存在 → 创建;存在 → 幂等跳过。
     """
     cfg = platform_config()
