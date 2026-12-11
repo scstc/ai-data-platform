@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-label="数据集仓库与版本治理">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6.8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#2675D8"/></marker><marker id="green" markerWidth="8" markerHeight="8" refX="6.8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#00887A"/></marker><marker id="gold" markerWidth="8" markerHeight="8" refX="6.8" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#C47C17"/></marker><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#DCE8F5"/></pattern></defs>
+<rect x="0" y="0" width="1200" height="820" rx="0" fill="#FDFEFF" data-graph-role="background"/>
+<rect x="30" y="32" width="6" height="48" rx="3" fill="#2675D8" data-graph-role="decoration"/>
+<text x="49" y="54" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" fill="#132D4C" text-anchor="start">数据集仓库与版本治理</text>
+<text x="49" y="82" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#536D86" text-anchor="start">平台受管与外部托管统一纳入逻辑数据集资产模型</text>
+<rect x="972" y="32" width="198" height="34" rx="17" fill="#EAF3FF" data-graph-role="decoration"/>
+<text x="1071" y="55" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" fill="#2675D8" text-anchor="middle">DATASET REPOSITORY</text>
+<line x1="30" y1="104" x2="1170" y2="104" stroke="#DCE6F1" stroke-width="1.5" data-graph-role="decoration"/>
+<rect x="30" y="132" width="258" height="475" rx="16" fill="#F1F6FC" stroke="#B9CEE3" stroke-width="1.5" data-graph-role="container"/>
+<rect x="31" y="133" width="256" height="42" rx="15" fill="#E7F0FA" data-graph-role="decoration"/>
+<rect x="31" y="160" width="256" height="15" rx="0" fill="#E7F0FA" data-graph-role="decoration"/>
+<text x="46" y="161" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">纳管数据来源</text>
+<rect x="43" y="189" width="232" height="169" rx="13" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="130.0" y="202" width="58" height="58" rx="10" fill="#E9F3FF" data-graph-role="decoration"/>
+<g transform="translate(137.0 209) scale(1.8333333333333333)" fill="none" stroke="#2675D8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><ellipse cx="12" cy="5" rx="8.5" ry="3.5"/><path d="M3.5 5v14c0 2 3.8 3.5 8.5 3.5s8.5-1.5 8.5-3.5V5M3.5 12c0 2 3.8 3.5 8.5 3.5s8.5-1.5 8.5-3.5"/></g>
+<text x="159.0" y="278" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#132D4C" text-anchor="middle">平台受管数据</text>
+<text x="159.0" y="304" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#536D86" text-anchor="middle">数据湖、上传</text>
+<text x="159.0" y="326" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#536D86" text-anchor="middle">治理产物</text>
+<rect x="43" y="382" width="232" height="169" rx="13" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="130.0" y="395" width="58" height="58" rx="10" fill="#E4F7F3" data-graph-role="decoration"/>
+<g transform="translate(137.0 402) scale(1.8333333333333333)" fill="none" stroke="#00887A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><path d="M3.5 6 6 21h12l2.5-15M3.5 6c0-2 4-3.5 8.5-3.5S20.5 4 20.5 6 16.5 9.5 12 9.5 3.5 8 3.5 6Z"/><path d="m8 14 3 3 5-5"/></g>
+<text x="159.0" y="471" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#132D4C" text-anchor="middle">第三方 S3 托管</text>
+<text x="159.0" y="497" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#536D86" text-anchor="middle">对象位置引用</text>
+<text x="159.0" y="519" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#536D86" text-anchor="middle">授权读取</text>
+<text x="159" y="579" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" fill="#00887A" text-anchor="middle">源对象不改写</text>
+<rect x="322" y="132" width="572" height="475" rx="16" fill="#F1F6FC" stroke="#B9CEE3" stroke-width="1.5" data-graph-role="container"/>
+<rect x="323" y="133" width="570" height="42" rx="15" fill="#E7F0FA" data-graph-role="decoration"/>
+<rect x="323" y="160" width="570" height="15" rx="0" fill="#E7F0FA" data-graph-role="decoration"/>
+<text x="338" y="161" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">数据集资产模型</text>
+<rect x="335" y="188" width="546" height="100" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="346" y="215.0" width="46" height="46" rx="10" fill="#E9F3FF" data-graph-role="decoration"/>
+<g transform="translate(353 222.0) scale(1.3333333333333333)" fill="none" stroke="#2675D8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></g>
+<text x="400" y="217" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">逻辑数据集 Dataset</text>
+<text x="400" y="240" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#536D86" text-anchor="start">名称、描述、标签、分类</text>
+<text x="400" y="260" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#536D86" text-anchor="start">所有者、有效期</text>
+<path d="M 288 274 L 322 274" stroke="#2675D8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 288 470 L 322 470" stroke="#00887A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green)"/>
+<path d="M 608 288 L 608 302 L 466 302 L 466 319" stroke="#2675D8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 608 302 L 749 302 L 749 319" stroke="#2675D8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="335" y="319" width="263" height="154" rx="13" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="437.5" y="332" width="58" height="58" rx="10" fill="#EAF0F6" data-graph-role="decoration"/>
+<g transform="translate(444.5 339) scale(1.8333333333333333)" fill="none" stroke="#54718D" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><rect x="3" y="3" width="13" height="14" rx="2"/><path d="M8 7h5M8 11h5M8 15h4M7 21h14V7"/></g>
+<text x="466.5" y="408" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#132D4C" text-anchor="middle">版本 V1</text>
+<text x="466.5" y="434" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#536D86" text-anchor="middle">历史数据、元信息</text>
+<rect x="618" y="319" width="263" height="154" rx="13" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="720.5" y="332" width="58" height="58" rx="10" fill="#E4F7F3" data-graph-role="decoration"/>
+<g transform="translate(727.5 339) scale(1.8333333333333333)" fill="none" stroke="#00887A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><rect x="3" y="3" width="13" height="14" rx="2"/><path d="M8 7h5M8 11h5M8 15h4M7 21h14V7"/></g>
+<text x="749.5" y="408" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#132D4C" text-anchor="middle">版本 V2</text>
+<text x="749.5" y="434" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#536D86" text-anchor="middle">当前版本、独立产物</text>
+<path d="M 598 396 L 618 396" stroke="#00887A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green)"/>
+<path d="M 466 473 L 466 499" stroke="#2675D8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 749 473 L 749 499" stroke="#2675D8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="335" y="499" width="263" height="91" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="346" y="521.5" width="46" height="46" rx="10" fill="#EAF0F6" data-graph-role="decoration"/>
+<g transform="translate(353 528.5) scale(1.3333333333333333)" fill="none" stroke="#54718D" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><path d="M5 2h10l5 5v15H5zM15 2v6h5M8 12h9M8 16h9M8 19h5"/></g>
+<text x="400" y="528" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">版本成员</text>
+<text x="400" y="551" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#536D86" text-anchor="start">文件、表、媒体</text>
+<rect x="618" y="499" width="263" height="91" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="629" y="521.5" width="46" height="46" rx="10" fill="#E4F7F3" data-graph-role="decoration"/>
+<g transform="translate(636 528.5) scale(1.3333333333333333)" fill="none" stroke="#00887A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><path d="M5 2h10l5 5v15H5zM15 2v6h5M8 12h9M8 16h9M8 19h5"/></g>
+<text x="683" y="528" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">版本成员</text>
+<text x="683" y="551" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#536D86" text-anchor="start">文件、表、媒体</text>
+<rect x="928" y="132" width="242" height="475" rx="16" fill="#F1F6FC" stroke="#B9CEE3" stroke-width="1.5" data-graph-role="container"/>
+<rect x="929" y="133" width="240" height="42" rx="15" fill="#E7F0FA" data-graph-role="decoration"/>
+<rect x="929" y="160" width="240" height="15" rx="0" fill="#E7F0FA" data-graph-role="decoration"/>
+<text x="944" y="161" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">资产操作</text>
+<rect x="941" y="189" width="216" height="91" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="952" y="211.5" width="46" height="46" rx="10" fill="#E4F7F3" data-graph-role="decoration"/>
+<g transform="translate(959 218.5) scale(1.3333333333333333)" fill="none" stroke="#00887A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><circle cx="12" cy="7" r="4"/><path d="M3 22v-3c0-5 4-7 9-7s9 2 9 7v3"/></g>
+<text x="1006" y="218" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">访问授权</text>
+<text x="1006" y="241" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#536D86" text-anchor="start">查看、编辑、管理</text>
+<rect x="941" y="301" width="216" height="91" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="952" y="323.5" width="46" height="46" rx="10" fill="#E9F3FF" data-graph-role="decoration"/>
+<g transform="translate(959 330.5) scale(1.3333333333333333)" fill="none" stroke="#2675D8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></g>
+<text x="1006" y="330" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">检索预览</text>
+<text x="1006" y="353" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#536D86" text-anchor="start">元信息、内容</text>
+<rect x="941" y="413" width="216" height="91" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="952" y="435.5" width="46" height="46" rx="10" fill="#E4F7F3" data-graph-role="decoration"/>
+<g transform="translate(959 442.5) scale(1.3333333333333333)" fill="none" stroke="#00887A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><path d="M4 3h11v6m-11 4v8h16v-6M10 13h12m-4-4 4 4-4 4"/></g>
+<text x="1006" y="442" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">交付导出</text>
+<text x="1006" y="465" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#536D86" text-anchor="start">本地、S3、训推</text>
+<path d="M 894 396 L 928 396" stroke="#00887A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green)"/>
+<rect x="30" y="632" width="1140" height="120" rx="16" fill="#F1F6FC" stroke="#B9CEE3" stroke-width="1.5" data-graph-role="container"/>
+<rect x="31" y="633" width="1138" height="42" rx="15" fill="#E7F0FA" data-graph-role="decoration"/>
+<rect x="31" y="660" width="1138" height="15" rx="0" fill="#E7F0FA" data-graph-role="decoration"/>
+<text x="46" y="661" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">版本发布及生命周期</text>
+<rect x="43" y="682" width="244" height="58" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="54" y="688.0" width="46" height="46" rx="10" fill="#E9F3FF" data-graph-role="decoration"/>
+<g transform="translate(61 695.0) scale(1.3333333333333333)" fill="none" stroke="#2675D8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><rect x="2" y="2" width="7" height="7" rx="1.5"/><rect x="15" y="15" width="7" height="7" rx="1.5"/><rect x="15" y="2" width="7" height="7" rx="1.5"/><path d="M9 5.5h6m3.5 3.5v6"/></g>
+<text x="108" y="719.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">草稿治理</text>
+<rect x="333" y="682" width="244" height="58" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="344" y="688.0" width="46" height="46" rx="10" fill="#F0EDFF" data-graph-role="decoration"/>
+<g transform="translate(351 695.0) scale(1.3333333333333333)" fill="none" stroke="#7254C7" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><path d="M12 2 21 6v6c0 5-4 8-9 10-5-2-9-5-9-10V6z"/><path d="m7 12 3.5 3.5L17 9"/></g>
+<text x="398" y="719.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">安全审核</text>
+<rect x="623" y="682" width="244" height="58" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="634" y="688.0" width="46" height="46" rx="10" fill="#E4F7F3" data-graph-role="decoration"/>
+<g transform="translate(641 695.0) scale(1.3333333333333333)" fill="none" stroke="#00887A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><circle cx="12" cy="12" r="10"/><path d="m7 12 3.5 3.5L17 9"/></g>
+<text x="688" y="719.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">当前发布版</text>
+<rect x="913" y="682" width="244" height="58" rx="12" fill="#FFFFFF" stroke="#D8E4F1" stroke-width="1.5"/>
+<rect x="924" y="688.0" width="46" height="46" rx="10" fill="#FFF3E1" data-graph-role="decoration"/>
+<g transform="translate(931 695.0) scale(1.3333333333333333)" fill="none" stroke="#C47C17" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" data-graph-role="decoration"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v7l5 3"/></g>
+<text x="978" y="719.0" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#132D4C" text-anchor="start">到期与回收</text>
+<path d="M 287 711 L 333 711" stroke="#00887A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green)"/>
+<path d="M 577 711 L 623 711" stroke="#00887A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green)"/>
+<path d="M 867 711 L 913 711" stroke="#00887A" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green)"/>
+<rect x="30" y="775" width="1140" height="36" rx="8" fill="#EDF4FB" data-graph-role="decoration"/>
+<text x="44" y="799" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#536D86" text-anchor="start">外部托管源对象保留原地数据；加工或净化产物另存受管版本，权限与生命周期独立管理。</text>
+</svg>
